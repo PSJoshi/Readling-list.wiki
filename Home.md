@@ -12,6 +12,6 @@
 * 5 Ways To Monitor DNS Traffic For Security Threats - http://www.darkreading.com/analytics/threat-intelligence/5-ways-to-monitor-dns-traffic-for-security-threats/a/d-id/1315868
 * Passive DNS monitoring your IR team needs it - https://www.redcanary.co/2015/07/02/passive-dns-monitoring-your-ir-team-needs-it/
 
-## Presentation
+## Presentations
 * DNS traffic monitoring - http://www.securityskeptic.com/DNS_Monitoring20140130.pdf
 * Passive DNS collection and analysis using DNSTAP - http://dnstap.info/slides/dnstap_vldss2014.pdf
