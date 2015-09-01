@@ -1,6 +1,7 @@
 # Interesting papers
 * [Google academic papers](http://research.google.com/pubs/papers.html)
 * [SANS Reading room](http://www.sans.org/reading-room)
+
 # Passive DNS log analyis
 ## Thesis
 * [Security monitoring of DNS Traffic](https://www.cs.auckland.ac.nz/~nevil/DNS%20History%20Database/Bojan_Zdrnja_CompSci780_Project.pdf)
