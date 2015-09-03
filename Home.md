@@ -4,8 +4,10 @@
 
 # Passive DNS log analyis
 
-## Thesis
+## Papers/Thesis
 * [Security monitoring of DNS Traffic](https://www.cs.auckland.ac.nz/~nevil/DNS%20History%20Database/Bojan_Zdrnja_CompSci780_Project.pdf)
+* [Detecting Botnet C&C domains from passive DNS data](https://www.ei.rub.de/media/emma/veroeffentlichungen/2013/10/31/predentifier.pdf)
+* [Exposure - a Passive DNS analysis service for detection of malicious domains](http://seclab.ccs.neu.edu/static/publications/tissec14_exposure.pdf)
 
 ## Articles
 * Monitor DNS Traffic & You Just Might Catch A RAT - http://www.darkreading.com/attacks-breaches/monitor-dns-traffic-and-you-just-might-catch-a-rat/a/d-id/1269593
@@ -15,3 +17,4 @@
 ## Presentations
 * DNS traffic monitoring - http://www.securityskeptic.com/DNS_Monitoring20140130.pdf
 * Passive DNS collection and analysis using DNSTAP - http://dnstap.info/slides/dnstap_vldss2014.pdf
+* Discovering malicious domains using DNS and Big Data - https://labs.opendns.com/wp-content/uploads/2013/06/discovering-new-malicious-domains-using-DNS-and-big-data.pdf
