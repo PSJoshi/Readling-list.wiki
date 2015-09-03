@@ -8,6 +8,8 @@
 * [Security monitoring of DNS Traffic](https://www.cs.auckland.ac.nz/~nevil/DNS%20History%20Database/Bojan_Zdrnja_CompSci780_Project.pdf)
 * [Detecting Botnet C&C domains from passive DNS data](https://www.ei.rub.de/media/emma/veroeffentlichungen/2013/10/31/predentifier.pdf)
 * [Exposure - a Passive DNS analysis service for detection of malicious domains](http://seclab.ccs.neu.edu/static/publications/tissec14_exposure.pdf)
+* [Botnet detection using Passive DNS](http://www.ru.nl/publish/pages/769526/z-thesis_pedroluz.pdf)
+* [Inspecting DNS flow traffic for the purpose of botnet detection](http://geant3.archive.geant.net/Media.../gn3_jra2_t4_M4_deliverable.pdf)
 
 ## Articles
 * Monitor DNS Traffic & You Just Might Catch A RAT - http://www.darkreading.com/attacks-breaches/monitor-dns-traffic-and-you-just-might-catch-a-rat/a/d-id/1269593
