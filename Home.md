@@ -15,10 +15,3 @@
 ## Presentations
 * DNS traffic monitoring - http://www.securityskeptic.com/DNS_Monitoring20140130.pdf
 * Passive DNS collection and analysis using DNSTAP - http://dnstap.info/slides/dnstap_vldss2014.pdf
-
-    # Version comparision using from distutils.version
-    >>> from distutils.version import LooseVersion, StrictVersion
-    >>> LooseVersion("2.3.1") < LooseVersion("10.1.2")
-    True
-    >>> StrictVersion("2.3.1") < StrictVersion("10.1.2")
-    True
