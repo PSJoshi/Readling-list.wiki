@@ -22,5 +22,5 @@
 * Discovering malicious domains using DNS and Big Data - https://labs.opendns.com/wp-content/uploads/2013/06/discovering-new-malicious-domains-using-DNS-and-big-data.pdf
 
 # Online python books
-[Python Cookbook](http://chimera.labs.oreilly.com/books/1230000000393/index.html)
-[Python 3 Patterns, Recipes and Idioms](http://python-3-patterns-idioms-test.readthedocs.org/en/latest/index.html#)
+* [Python Cookbook](http://chimera.labs.oreilly.com/books/1230000000393/index.html)
+* [Python 3 Patterns, Recipes and Idioms](http://python-3-patterns-idioms-test.readthedocs.org/en/latest/index.html#)
