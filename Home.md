@@ -3,7 +3,11 @@
 * [SANS Reading room](http://www.sans.org/reading-room)
 
 # Passive DNS log analyis
-
+## DNS records collection - daemon
+* PassiveDNS - https://github.com/gamelinux/passivedns/issues
+## Passive DNS - Web - GUI
+* [pdns.ui](https://github.com/phunold/pdns-ui)
+* [phunold](https://github.com/phunold)
 ## Papers/Thesis
 * [Security monitoring of DNS Traffic](https://www.cs.auckland.ac.nz/~nevil/DNS%20History%20Database/Bojan_Zdrnja_CompSci780_Project.pdf)
 * [Detecting Botnet C&C domains from passive DNS data](https://www.ei.rub.de/media/emma/veroeffentlichungen/2013/10/31/predentifier.pdf)
