@@ -31,3 +31,15 @@
 # Online python books
 * [Python Cookbook](http://chimera.labs.oreilly.com/books/1230000000393/index.html)
 * [Python 3 Patterns, Recipes and Idioms](http://python-3-patterns-idioms-test.readthedocs.org/en/latest/index.html#)
+
+# Advanced Persistent Threats (APT), Indicators of compromise(IOC) etc
+* APT notes - https://github.com/kbandla/APTnotes
+* IOC parser - https://github.com/armbues/ioc_parser
+* IOC export - 
+  * http://aptnotes.malwareconfig.com/ioc_export.json
+  * http://aptnotes.malwareconfig.com/ioc_export.csv 
+
+# IP blocklists
+* https://zeltser.com/malicious-ip-blocklists/
+# PCAP analysis
+* How to handle PcapNG files - http://www.netresec.com/?page=Blog&month=2012-12&post=HowTo-handle-PcapNG-files
