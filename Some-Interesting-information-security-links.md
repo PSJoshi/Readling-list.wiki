@@ -5,7 +5,7 @@
 # Passive DNS log analyis
 
 ## DNS records collection - daemon
-* PassiveDNS - https://github.com/gamelinux/passivedns/issues
+* PassiveDNS - https://github.com/gamelinux/passivedns
 
 ## Passive DNS - Web - GUI
 * [pdns.ui](https://github.com/phunold/pdns-ui)
@@ -44,3 +44,13 @@
 
 # PCAP analysis
 * How to handle PcapNG files - http://www.netresec.com/?page=Blog&month=2012-12&post=HowTo-handle-PcapNG-files
+
+# Bro
+## Videos
+* [Graphing Bro Metrics - Justin Azoff](https://www.youtube.com/watch?v=VkBYyG3y1h0)
+* [How to write protocol analyzer in Bro](https://www.youtube.com/watch?v=1eDIl9y6ZnM&feature=youtu.be)
+
+## Blog posts
+* [Network Security Monitoring With Bro IDS, TCPDump And MongoDB](https://www.nettitude.co.uk/network-security-monitoring-with-bro-ids-tcpdump-and-mongodb/)
+* [Bro - what's it good for](http://jshlbrd.blogspot.in/2015/04/bro-whats-it-good-for.html)
+* [Watch Tor connections](https://github.com/CrowdStrike/cs-bro/tree/master/bro-scripts/tor)
