@@ -14,6 +14,7 @@
 ## github repos
 * DNS traffic indexer and analyzer - https://github.com/fygrave/dnslyzer
 * PassiveDNS visualization and server toolkit - https://github.com/adulau/pdns-toolkit
+
 ## Papers/Thesis
 * [Security monitoring of DNS Traffic](https://www.cs.auckland.ac.nz/~nevil/DNS%20History%20Database/Bojan_Zdrnja_CompSci780_Project.pdf)
 * [Detecting Botnet C&C domains from passive DNS data](https://www.ei.rub.de/media/emma/veroeffentlichungen/2013/10/31/predentifier.pdf)
