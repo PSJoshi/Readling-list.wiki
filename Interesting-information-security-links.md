@@ -58,6 +58,7 @@
 * [Network Security Monitoring With Bro IDS, TCPDump And MongoDB](https://www.nettitude.co.uk/network-security-monitoring-with-bro-ids-tcpdump-and-mongodb/)
 * [Bro - what's it good for](http://jshlbrd.blogspot.in/2015/04/bro-whats-it-good-for.html)
 * [Watch Tor connections](https://github.com/CrowdStrike/cs-bro/tree/master/bro-scripts/tor)
+* [Bro-timemachine](http://www.mattclemons.com/2015/08/timemachine-with-pfring.html)
 
 ## Presentations
 * Scaling up your network monitoring - http://meetings.internet2.edu/media/medialibrary/2014/10/23/20141028-stoffer-monitoring.pdf
