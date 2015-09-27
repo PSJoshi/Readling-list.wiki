@@ -59,5 +59,10 @@
 * [Bro - what's it good for](http://jshlbrd.blogspot.in/2015/04/bro-whats-it-good-for.html)
 * [Watch Tor connections](https://github.com/CrowdStrike/cs-bro/tree/master/bro-scripts/tor)
 
+## Bro tutorials
+* Broversity Lesson 1 - http://syncurity.net/2013/08/14/broversity-lesson-1-2/
+* Broversity Lesson 2 - http://syncurity.net/2013/08/21/broversity-lesson-2/
+* Broversity Lesson 3 - http://syncurity.net/2013/09/02/broversity-lesson-3-bro-control-structures-part-i/
+
 ## Bro scripts
 * https://github.com/anthonykasza/beginner_brogramming
