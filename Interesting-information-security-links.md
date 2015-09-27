@@ -59,6 +59,9 @@
 * [Bro - what's it good for](http://jshlbrd.blogspot.in/2015/04/bro-whats-it-good-for.html)
 * [Watch Tor connections](https://github.com/CrowdStrike/cs-bro/tree/master/bro-scripts/tor)
 
+## Presentations
+* Scaling up your network monitoring - http://meetings.internet2.edu/media/medialibrary/2014/10/23/20141028-stoffer-monitoring.pdf
+
 ## Bro tutorials
 * Broversity Lesson 1 - http://syncurity.net/2013/08/14/broversity-lesson-1-2/
 * Broversity Lesson 2 - http://syncurity.net/2013/08/21/broversity-lesson-2/
