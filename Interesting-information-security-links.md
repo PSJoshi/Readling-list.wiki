@@ -73,3 +73,4 @@
 
 # Penetration testing tools
 * Evil Foca (DoS, Dns hijacking etc)  - https://www.elevenpaths.com/labstools/evil-foca/index.html
+* Review router,firewall rules - https://code.google.com/p/nipper-ng/
