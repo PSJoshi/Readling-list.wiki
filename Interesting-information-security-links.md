@@ -62,6 +62,7 @@
 
 ## Presentations
 * Scaling up your network monitoring - http://meetings.internet2.edu/media/medialibrary/2014/10/23/20141028-stoffer-monitoring.pdf
+* Bro IDS introduction - https://prezi.com/g4nahoes3nuj/bro-ids-introduction/
 
 ## Bro tutorials
 * Broversity Lesson 1 - http://syncurity.net/2013/08/14/broversity-lesson-1-2/
