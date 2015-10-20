@@ -44,23 +44,23 @@
 
 #IPython labs
 * Python intro, Numpy intro, Matplotlib intro
-* * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW0.ipynb
-* * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW0_solutions.ipynb
+  * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW0.ipynb
+  * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW0_solutions.ipynb
 * Web scraping, data aggregation, plotting, forecasting, model evaluation 
-* * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW1.ipynb
-* * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW1_solutions.ipynb
+  * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW1.ipynb
+  * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW1_solutions.ipynb
 * Data manipulation, predictions, evaluations 
-* * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW2.ipynb
-* * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW2_solutions.ipynb
+  * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW2.ipynb
+  * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW2_solutions.ipynb
 * Sentiment analysis, predictive modeling, model calibration 
-* * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW3.ipynb
-* * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW3_solutions.ipynb
+  * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW3.ipynb
+  * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW3_solutions.ipynb
 * Recommendation engine, mapreduce
-* * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW4.ipynb
-* * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW4_solutions.ipynb
+  * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW4.ipynb
+  * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW4_solutions.ipynb
 * Network analysis and visualization
-* * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW5.ipynb
-* * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW5_solutions.ipynb
+  * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW5.ipynb
+  * http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/HW5_solutions.ipynb
 * Lab 2 - Web scrapping - https://github.com/cs109/content/tree/master/labs/lab2
 * Lab 3 - EDA, Pandas, Matplotlib - http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/labs/lab3/lab3full.ipynb
 * Lab 4 - Scikit-Learn, Regression, PCA - http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/labs/lab4/Lab4full.ipynb
@@ -72,5 +72,5 @@
 * Lab 10 - Support Vector Machines - http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/labs/lab10/Lab_10.ipynb
 
 # Learn data mining Harvard's Data Science Course, CS109 
-* * Content - https://github.com/cs109/content/
-* * Videos - https://github.com/vaishaks/cs109-dl-videos
+* Content - https://github.com/cs109/content/
+* Videos - https://github.com/vaishaks/cs109-dl-videos
