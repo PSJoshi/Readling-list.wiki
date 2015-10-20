@@ -16,7 +16,7 @@
 # Interesting Links
   * Machine learning summer school - Sydney 2015 -http://nuit-blanche.blogspot.in/2015/08/saturday-video-morning-machine-learning.html
   * Machine learning libraries in various languages - http://linkis.com/www.kdnuggets.com/20/t5zJY
-  * 
+
 # Machine learning books
 * http://www.mln.io/resources/books/
 
@@ -71,6 +71,6 @@
 * Lab 9 - Networks - http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/labs/lab9/lab_9.ipynb
 * Lab 10 - Support Vector Machines - http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/labs/lab10/Lab_10.ipynb
 
-* Learn data mining Harvard's Data Science Course, CS109 
+# Learn data mining Harvard's Data Science Course, CS109 
 * * Content - https://github.com/cs109/content/
 * * Videos - https://github.com/vaishaks/cs109-dl-videos
