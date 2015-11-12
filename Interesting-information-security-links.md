@@ -2,6 +2,10 @@
 * [Google academic papers](http://research.google.com/pubs/papers.html)
 * [SANS Reading room](http://www.sans.org/reading-room)
 
+# Information Security Guides/Best practices 
+* Security guide - https://spaces.internet2.edu/display/2014infosecurityguide/Welcome+to+the+Guide
+* Best practices - https://spaces.internet2.edu/display/2014infosecurityguide/Home
+
 # Passive DNS log analyis
 
 ## DNS records collection - daemon
