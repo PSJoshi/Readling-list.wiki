@@ -24,28 +24,25 @@ The pv command prints to stderr the current number of lines per second (the defa
 If you don't say --line-mode, it'll count bytes, which is probably not what you want for server logs, but could be handy elsewhere.
 
 Another example: 
-# tail -f access.log | pv -l -i10 -r >/dev/null
+    tail -f access.log | pv -l -i10 -r >/dev/null
 
-Realtime lines per second in a log file
-
-Displays the realtime line output rate of a logfile.
-
--l tels pv to count lines
-
--i to refresh every 10 seconds
-
+    Realtime lines per second in a log file
+    Displays the realtime line output rate of a logfile.
+    -l tels pv to count lines
+    -i to refresh every 10 seconds
 Yet another option is to make use of package like logtop
 
 # Linux performance analysis in 60s
-# uptime
-# dmesg|tail
-# vmstat 1
-# mpstat -P ALL 1
-# pidstat 1
-# iostat -xz 1
-# free -m
-# sar -n DEV 1
-# sar -n TCP,ETCP 1
+Make use of the following linux tools: 
+    uptime
+    dmesg|tail
+    vmstat 1
+    mpstat -P ALL 1
+    pidstat 1
+    iostat -xz 1
+    free -m
+    sar -n DEV 1
+    sar -n TCP,ETCP 1
 
 Basically, above commands check for:
     if the load appeared steady
