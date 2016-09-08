@@ -1,19 +1,20 @@
 # Detect process generating ICMP traffic
- netstat -apnw # ICMP shows up as raw. Find out the pid of interest.
+    netstat -apnw 
+  # ICMP traffic shows up as raw. Find out the pid of interest.
+
 Then, use ps -ef to grep the full details of pid
 
 # Find subdirectories - 
- [root@psj admin]# ls -F |grep -E "/.*"
+    [root@psj admin]# ls -F |grep -E "/.*"
 
 # Count occurrences per minute in a log file
-
-grep <something> logfile | cut -c2-18 | uniq -c
+    grep <something> logfile | cut -c2-18 | uniq -c
 
 you can use another command - pv 
 
 Pipe Viewer(pv) prints stats about the data passing through it, and can run anywhere in your pipeline, since it pipes stdin directly over to stdout. For example:
 
-tail -f /var/log/nginx/access.log | pv --line-mode --rate > /dev/null
+    tail -f /var/log/nginx/access.log | pv --line-mode --rate > /dev/null
 
 The pv command prints to stderr the current number of lines per second (the default is bytes per second), which, for this particular data source (Nginx's default log file), equates to incoming web requests per second. Since we are only interested in counts, stdout is piped into /dev/null. There are also options like:
 
@@ -34,15 +35,15 @@ Yet another option is to make use of package like logtop
 
 # Linux performance analysis in 60s
 Make use of the following linux tools: 
-    uptime
-    dmesg|tail
-    vmstat 1
-    mpstat -P ALL 1
-    pidstat 1
-    iostat -xz 1
-    free -m
-    sar -n DEV 1
-    sar -n TCP,ETCP 1
+    * uptime
+    * dmesg|tail
+    * vmstat 1
+    * mpstat -P ALL 1
+    * pidstat 1
+    * iostat -xz 1
+    * free -m
+    * sar -n DEV 1
+    * sar -n TCP,ETCP 1
 
 Basically, above commands check for:
     if the load appeared steady
