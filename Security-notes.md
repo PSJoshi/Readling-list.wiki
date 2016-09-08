@@ -35,15 +35,15 @@ Yet another option is to make use of package like logtop
 
 # Linux performance analysis in 60s
 Make use of the following linux tools: 
-    * uptime
-    * dmesg|tail
-    * vmstat 1
-    * mpstat -P ALL 1
-    * pidstat 1
-    * iostat -xz 1
-    * free -m
-    * sar -n DEV 1
-    * sar -n TCP,ETCP 1
+* uptime
+* dmesg|tail
+* vmstat 1
+* mpstat -P ALL 1
+* pidstat 1
+* iostat -xz 1
+* free -m
+* sar -n DEV 1
+* sar -n TCP,ETCP 1
 
 Basically, above commands check for:
     if the load appeared steady
