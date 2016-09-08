@@ -16,9 +16,15 @@
 # Interesting Links
   * Machine learning summer school - Sydney 2015 -http://nuit-blanche.blogspot.in/2015/08/saturday-video-morning-machine-learning.html
   * Machine learning libraries in various languages - http://linkis.com/www.kdnuggets.com/20/t5zJY
+  * Machine learning algorithms - https://gab41.lab41.org/the-10-algorithms-machine-learning-engineers-need-to-know-f4bb63f5b2fa#.yzeel0ymn
 
 # Machine learning books
 * http://www.mln.io/resources/books/
+* http://ciml.info/
+* http://statweb.stanford.edu/~tibs/ElemStatLearn/
+* http://web4.cs.ucl.ac.uk/staff/D.Barber/pmwiki/pmwiki.php?n=Brml.HomePage
+* http://www.gaussianprocess.org/gpml/chapters/
+* http://www.intechopen.com/books/machine_learning
 
 # Machine learning resources
 * http://www.mln.io/resources/
